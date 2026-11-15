@@ -5,5 +5,5 @@ Here we can keep you running about the things that get improved, new features th
 First we'd like to say some things about the project;
 This project was actually only created _thanks_ to one person: [JustinCase-306](https://github.com/JustinCase-306) 
 because of an argument I (Benjamin-306) had with him.
-So we weren't able to continue making our own project [DecayFields](https://github.com/JustinCase-306/decay_fields)
-or [DecayPlains](github.com://BAJ-Games/DecayPlains)
+So we weren't able to continue making our own project [DecayFields](https://github.com/JustinCase-306/decay_fields) on his account
+or [DecayPlains](https://github.com/BAJ-Games/DecayPlains) on my account/organisation.
